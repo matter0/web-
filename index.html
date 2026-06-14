@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="记录前端学习、校园成长与日常思考的响应式个人博客。"
+  >
+  <title>向前笔记 | 前端学习与校园生活</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/blog-core.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="向前笔记首页">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span>向前笔记</span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="主要导航">
+        <a href="#home">首页</a>
+        <a href="#posts">文章</a>
+        <a href="#about">关于</a>
+        <a href="#comments">评论</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          id="theme-toggle"
+          class="icon-button"
+          type="button"
+          aria-label="切换为深色模式"
+          title="切换明暗主题"
+        >
+          <span class="theme-icon" aria-hidden="true">☾</span>
+        </button>
+        <button
+          id="menu-toggle"
+          class="menu-button"
+          type="button"
+          aria-controls="site-nav"
+          aria-expanded="false"
+          aria-label="打开导航菜单"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">FRONT-END · CAMPUS · LIFE</p>
+          <h1>记录代码，<br>也记录成长。</h1>
+          <p class="hero-lead">
+            你好，我是一名正在学习 Web 开发的大学生。这里分享前端实践、
+            课程项目复盘，以及校园生活里的小发现。
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#posts">浏览文章</a>
+            <a class="button button-secondary" href="#about">认识我</a>
+          </div>
+          <dl class="hero-stats" aria-label="博客统计">
+            <div><dt>06</dt><dd>原创文章</dd></div>
+            <div><dt>03</dt><dd>内容分类</dd></div>
+            <div><dt>2026</dt><dd>持续更新</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-visual" aria-label="前端代码主题插画">
+          <div class="code-window">
+            <div class="window-bar">
+              <span></span><span></span><span></span>
+              <p>hello-web.js</p>
+            </div>
+            <pre aria-hidden="true"><code><span class="code-purple">const</span> student = {
+  goal: <span class="code-green">"持续学习"</span>,
+  skills: [
+    <span class="code-green">"HTML5"</span>,
+    <span class="code-green">"CSS3"</span>,
+    <span class="code-green">"JavaScript"</span>
+  ]
+};
+
+student.<span class="code-blue">keepGrowing</span>();</code></pre>
+          </div>
+          <span class="floating-tag tag-html">HTML</span>
+          <span class="floating-tag tag-css">CSS</span>
+          <span class="floating-tag tag-js">JS</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="posts" class="section posts-section">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">LATEST WRITING</p>
+            <h2>最近文章</h2>
+          </div>
+          <p>从课堂知识到真实页面，把每一次实践整理成可复用的经验。</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="文章分类筛选">
+          <button class="filter-button is-active" type="button" data-filter="all">
+            全部
+          </button>
+          <button class="filter-button" type="button" data-filter="tech">
+            前端技术
+          </button>
+          <button class="filter-button" type="button" data-filter="campus">
+            校园成长
+          </button>
+          <button class="filter-button" type="button" data-filter="life">
+            生活随笔
+          </button>
+          <span id="filter-status" class="filter-status" aria-live="polite">
+            共 6 篇文章
+          </span>
+        </div>
+
+        <div class="content-grid">
+          <div id="post-grid" class="post-grid">
+            <article class="post-card featured-post" data-category="tech">
+              <div class="post-cover cover-blue">
+                <span class="cover-symbol" aria-hidden="true">&lt;HTML&gt;</span>
+                <span class="post-category">前端技术</span>
+              </div>
+              <div class="post-body">
+                <div class="post-meta"><time datetime="2026-06-10">2026.06.10</time><span>8 分钟阅读</span></div>
+                <h3>从 div 到语义化：让 HTML 结构真正表达内容</h3>
+                <p>结合个人博客项目，梳理 header、nav、article 等标签的使用场景与可访问性价值。</p>
+                <a href="#comments" class="text-link">阅读全文 <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <article class="post-card" data-category="tech">
+              <div class="post-cover cover-violet">
+                <span class="cover-symbol" aria-hidden="true">{ CSS }</span>
+                <span class="post-category">前端技术</span>
+              </div>
+              <div class="post-body">
+                <div class="post-meta"><time datetime="2026-06-06">2026.06.06</time><span>6 分钟阅读</span></div>
+                <h3>用 Grid 与媒体查询完成三端响应式布局</h3>
+                <p>从 PC 双栏到手机单栏，记录断点选择、内容重排与触控尺寸的设计过程。</p>
+                <a href="#comments" class="text-link">阅读全文 <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <article class="post-card" data-category="campus">
+              <div class="post-cover cover-cyan">
+                <span class="cover-symbol" aria-hidden="true">PLAN</span>
+                <span class="post-category">校园成长</span>
+              </div>
+              <div class="post-body">
+                <div class="post-meta"><time datetime="2026-05-28">2026.05.28</time><span>5 分钟阅读</span></div>
+                <h3>课程设计不拖延：我的一周拆解方法</h3>
+                <p>把需求、设计、编码、测试和报告分成可完成的小任务，让大型作业不再失控。</p>
+                <a href="#comments" class="text-link">阅读全文 <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <article class="post-card" data-category="life">
+              <div class="post-cover cover-orange">
+                <span class="cover-symbol" aria-hidden="true">18:30</span>
+                <span class="post-category">生活随笔</span>
+              </div>
+              <div class="post-body">
+                <div class="post-meta"><time datetime="2026-05-20">2026.05.20</time><span>4 分钟阅读</span></div>
+                <h3>晚课之后，沿着操场慢慢走一圈</h3>
+                <p>有些问题不一定要在电脑前解决，离开屏幕后反而更容易找到思路。</p>
+                <a href="#comments" class="text-link">阅读全文 <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <article class="post-card" data-category="tech">
+              <div class="post-cover cover-green">
+                <span class="cover-symbol" aria-hidden="true">JS()</span>
+                <span class="post-category">前端技术</span>
+              </div>
+              <div class="post-body">
+                <div class="post-meta"><time datetime="2026-05-12">2026.05.12</time><span>7 分钟阅读</span></div>
+                <h3>原生 JavaScript 中的事件、状态与表单验证</h3>
+                <p>不借助框架，理解 DOM 事件如何驱动筛选、主题切换和评论提交。</p>
+                <a href="#comments" class="text-link">阅读全文 <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+
+            <article class="post-card" data-category="campus">
+              <div class="post-cover cover-pink">
+                <span class="cover-symbol" aria-hidden="true">TEAM</span>
+                <span class="post-category">校园成长</span>
+              </div>
+              <div class="post-body">
+                <div class="post-meta"><time datetime="2026-05-01">2026.05.01</time><span>5 分钟阅读</span></div>
+                <h3>小组作业里，如何让沟通比代码更清晰</h3>
+                <p>明确文件边界、提交说明和验收标准，能够减少很多不必要的返工。</p>
+                <a href="#comments" class="text-link">阅读全文 <span aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+
+          <aside class="sidebar" aria-label="博主信息">
+            <section class="profile-card">
+              <div class="avatar" aria-hidden="true">向</div>
+              <h2>你好，我是向前</h2>
+              <p>计算机相关专业学生，正在认真学习如何把想法变成好用、好看的网页。</p>
+              <div class="profile-links">
+                <a href="#about">个人简介</a>
+                <a href="#comments">给我留言</a>
+              </div>
+            </section>
+
+            <section class="sidebar-card">
+              <h2>正在学习</h2>
+              <div class="skill-list">
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                <span>响应式设计</span><span>Git</span><span>Web 可访问性</span>
+              </div>
+            </section>
+
+            <section class="sidebar-card quote-card">
+              <p>“把复杂的事情拆小，把每个小步骤认真完成。”</p>
+            </section>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="container about-grid">
+        <div class="about-art" aria-hidden="true">
+          <div class="about-orbit"></div>
+          <span>&lt;/&gt;</span>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow">ABOUT THIS BLOG</p>
+          <h2>在学习与生活之间，留下可回看的坐标。</h2>
+          <p>
+            这个博客既是 Web 课程设计，也是我的学习档案。我希望通过持续记录，
+            把零散知识整理成自己的理解，同时保存校园生活中值得记住的片段。
+          </p>
+          <ul class="check-list">
+            <li>用真实项目巩固课堂知识</li>
+            <li>关注结构、体验与代码质量</li>
+            <li>保持好奇，也保持稳定输出</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="comments" class="section comments-section">
+      <div class="container comments-grid">
+        <div>
+          <p class="eyebrow">LEAVE A MESSAGE</p>
+          <h2>评论与交流</h2>
+          <p class="section-intro">欢迎分享你的建议。评论会保存在当前浏览器中，刷新页面后仍可查看。</p>
+
+          <div id="comment-list" class="comment-list" aria-live="polite">
+            <article class="comment-item">
+              <div class="comment-avatar" aria-hidden="true">访</div>
+              <div>
+                <header>
+                  <strong>热心访客</strong>
+                  <time datetime="2026-06-12">2026.06.12</time>
+                </header>
+                <p>页面结构很清楚，期待继续更新学习笔记！</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <form id="comment-form" class="comment-form" novalidate>
+          <h2>写下你的评论</h2>
+          <div class="form-field">
+            <label for="comment-name">姓名</label>
+            <input id="comment-name" name="name" type="text" autocomplete="name" placeholder="你的称呼">
+            <small id="name-error" class="field-error"></small>
+          </div>
+          <div class="form-field">
+            <label for="comment-email">邮箱</label>
+            <input id="comment-email" name="email" type="email" autocomplete="email" placeholder="name@example.com">
+            <small id="email-error" class="field-error"></small>
+          </div>
+          <div class="form-field">
+            <label for="comment-content">评论内容</label>
+            <textarea id="comment-content" name="content" rows="5" placeholder="写下你的想法"></textarea>
+            <small id="content-error" class="field-error"></small>
+          </div>
+          <button class="button button-primary submit-button" type="submit">发表评论</button>
+          <p id="form-status" class="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 向前笔记 · 用 HTML、CSS 与 JavaScript 构建</p>
+      <a href="#home">返回顶部 ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
